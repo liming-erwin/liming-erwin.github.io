@@ -203,7 +203,7 @@
     <p class="note"><b>Straight up:</b> I have not held a PM title. Every role below is QA or SDET. What I am claiming is that the work involved prioritisation under constraint, cross-functional decisions, and building things for internal users — and that this is the part of the job I want more of.</p>
   </header>
 
-  <h2 class="sec">Six decisions</h2>
+  <h2 class="sec">Five decisions</h2>
 
     <article class="case">
     <h3>Being the customer's eyes and ears</h3>
@@ -227,7 +227,7 @@
     </dl>
   </article>
 
-  <article class="case">
+<article class="case">
     <h3>Choosing which half to automate</h3>
     <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
     <dl class="rowset">
@@ -260,9 +260,12 @@
     </dl>
   </article>
 
+  <h2 class="sec">Apple Developer Academy</h2>
+  <p style="font-size:15px;color:var(--ink-2);max-width:var(--measure);margin-bottom:6px">Three team projects built alongside the day job. Small teams, hard deadlines, and every decision visible in the git history.</p>
+
 <article class="case">
     <h3>Two developers, one machine</h3>
-    <p class="ctx">Oren · Apple Developer Academy · 2026</p>
+    <p class="ctx">Oren · Apple Developer Academy · Team of 2, 3 weeks · 2026</p>
     <dl class="rowset">
       <div class="row"><dt>Problem</dt><dd>An iPad app that grades fruit from sensor readings sent by an ESP32 rig over Bluetooth. The rig was a single physical object. Only one of us could hold it at a time.</dd></div>
       <div class="row"><dt>Decision</dt><dd>Put a protocol between the app and the hardware, with two implementations behind it — the real Bluetooth one and an in-process mock. Swapping them is a settings toggle.</dd></div>
@@ -322,6 +325,28 @@
       </div>
       <figcaption>Nothing to the right of the swap point knows or cares which source is attached. That is the entire point: the constraint was about people, and the fix was structural.</figcaption>
     </figure>
+  </article>
+
+  <article class="case">
+    <h3>Three people, two weeks, one codebase</h3>
+    <p class="ctx">Hijauin · Apple Developer Academy · Team of 3, 2 weeks · 2026</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>A volunteering-programme app built by three developers on parallel branches against a two-week deadline. The bottleneck was never writing the code — it was making three streams of it agree at the end of each day.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Treat integration as a job someone has to own rather than a chore everyone shares. I took the merges, which meant reading everyone's work as it landed and resolving the conflicts between them instead of leaving each author to untangle their own.</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Owning the merges surfaces drift early — two people solving the same problem differently, or a pattern quietly diverging across files. I ran a consistency pass over 23 files to pull the codebase back together once that drift was visible.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd><b class="m">21 of 23</b> pull requests merged by me, and a codebase that stayed coherent under three-way parallel work. I also wrote about <b class="m">66%</b> of what shipped.</dd></div>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>Putting the risky half in one pair of hands</h3>
+    <p class="ctx">REFRM · Apple Developer Academy · Team of 3, 1 week · 2026</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>A padel coaching app that watches your stroke through the camera and counts reps, built by three people in a single week. The 3D body-pose tracking was the part that might simply not work in time.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Split the team along that risk. One person took the computer vision end to end; I took everything the athlete touches — the training home, the session setup, the state behind them. The seam between us was agreed up front so neither side waited on the other.</dd></div>
+      <div class="row"><dt>Tradeoff</dt><dd>Concentrating the unknown in one person makes it a single point of failure. The upside is that it fails in one place: if the vision work had slipped, the rest of the app still existed and could have been demonstrated against a stub.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Both halves met in the middle in a week. I wrote <b class="m">100%</b> of the training and session-configuration screens, and integrated them against a pose-detection layer I did not build.</dd></div>
+    </dl>
   </article>
 
   <h2 class="sec">How I work with people</h2>
