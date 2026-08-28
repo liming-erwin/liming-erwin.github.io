@@ -265,7 +265,7 @@
 
 <article class="case">
     <h3>Nobody should be blocked on a physical object</h3>
-    <p class="ctx">Oren · Apple Developer Academy · Team of 2, 3 weeks · 2026</p>
+    <p class="ctx">Oren · Apple Developer Academy · Team of 5 (2 developers), 3 weeks · 2026</p>
     <dl class="rowset">
       <div class="row"><dt>Problem</dt><dd>An iPad app that grades fruit from sensor readings sent by an ESP32 rig over Bluetooth. The rig was a single physical object. Only one of us could hold it at a time.</dd></div>
       <div class="row"><dt>Decision</dt><dd>Put a protocol between the app and the hardware, with two implementations behind it — the real Bluetooth one and an in-process mock. Swapping them is a settings toggle.</dd></div>
@@ -329,9 +329,9 @@
 
   <article class="case">
     <h3>Someone has to hold the middle</h3>
-    <p class="ctx">Hijauin · Apple Developer Academy · Team of 6, 2 weeks · 2026</p>
+    <p class="ctx">Hijauin · Apple Developer Academy · Team of 6 (3 developers), 2 weeks · 2026</p>
     <dl class="rowset">
-      <div class="row"><dt>Context</dt><dd>A volunteering-programme app built by six people in two weeks. The whole team did the product work first — research, and deciding what was worth building — before splitting into a design group and a tech group to make it.</dd></div>
+      <div class="row"><dt>Context</dt><dd>A volunteering-programme app built by six people in two weeks — three developers and a design group. The whole team did the product work first — research, and deciding what was worth building — before splitting into a design group and a tech group to make it.</dd></div>
       <div class="row"><dt>Problem</dt><dd>Once a team splits, it drifts. Decisions taken in one group stop reaching the other, three developers on parallel branches diverge quietly, and both kinds of gap only surface late, when they are expensive.</dd></div>
       <div class="row"><dt>Role</dt><dd>I sat across both. I took part in the product research and the decisions that came out of it, built in the tech group, and carried the project-management side — keeping design and engineering pointed at the same thing, folding design feedback back into what was already built, and owning the merges so parallel work actually converged.</dd></div>
       <div class="row"><dt>Outcome</dt><dd><b class="m">21 of 23</b> pull requests merged by me, the conflicts between them resolved as they arose, and a codebase that stayed coherent under three-way parallel work. I wrote about <b class="m">66%</b> of what shipped.</dd></div>
@@ -340,9 +340,9 @@
 
     <article class="case">
     <h3>The risky half in one pair of hands</h3>
-    <p class="ctx">REFRM · Apple Developer Academy · Team of 3, 1 week · 2026</p>
+    <p class="ctx">REFRM · Apple Developer Academy · Team of 5 (3 developers), 1 week · 2026</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>A padel coaching app that watches your stroke through the camera and counts reps, built by three people in a single week. The 3D body-pose tracking was the part that might simply not work in time.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>A padel coaching app that watches your stroke through the camera and counts reps, built by a team of five — three developers and two designers — in a single week. The 3D body-pose tracking was the part that might simply not work in time.</dd></div>
       <div class="row"><dt>Split</dt><dd>The work divided along that risk. One person took the computer vision end to end; I took everything the athlete touches — the training home, the session setup, and the state behind them — and we agreed where the two would meet.</dd></div>
       <div class="row"><dt>Effect</dt><dd>Concentrating the unknown in one place meant the rest of the app was never waiting on it. Had the vision work slipped, there would still have been something to show.</dd></div>
       <div class="row"><dt>Outcome</dt><dd>Both halves met in the middle inside the week. I wrote <b class="m">100%</b> of the training and session-configuration screens, and integrated them against a pose-detection layer I did not build.</dd></div>
