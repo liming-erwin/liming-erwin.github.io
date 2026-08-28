@@ -264,7 +264,7 @@
   <p style="font-size:15px;color:var(--ink-2);max-width:var(--measure);margin-bottom:6px">Three team projects built alongside the day job. Small teams, hard deadlines, and every decision visible in the git history.</p>
 
 <article class="case">
-    <h3>Two developers, one machine</h3>
+    <h3>Nobody should be blocked on a physical object</h3>
     <p class="ctx">Oren · Apple Developer Academy · Team of 2, 3 weeks · 2026</p>
     <dl class="rowset">
       <div class="row"><dt>Problem</dt><dd>An iPad app that grades fruit from sensor readings sent by an ESP32 rig over Bluetooth. The rig was a single physical object. Only one of us could hold it at a time.</dd></div>
@@ -328,13 +328,13 @@
   </article>
 
   <article class="case">
-    <h3>Three people, two weeks, one codebase</h3>
-    <p class="ctx">Hijauin · Apple Developer Academy · Team of 3, 2 weeks · 2026</p>
+    <h3>Someone has to hold the middle</h3>
+    <p class="ctx">Hijauin · Apple Developer Academy · Team of 6, 2 weeks · 2026</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>A volunteering-programme app built by three developers on parallel branches against a two-week deadline. The bottleneck was never writing the code — it was making three streams of it agree at the end of each day.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Treat integration as a job someone has to own rather than a chore everyone shares. I took the merges, which meant reading everyone's work as it landed and resolving the conflicts between them instead of leaving each author to untangle their own.</dd></div>
-      <div class="row"><dt>Practice</dt><dd>Owning the merges surfaces drift early — two people solving the same problem differently, or a pattern quietly diverging across files. I ran a consistency pass over 23 files to pull the codebase back together once that drift was visible.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd><b class="m">21 of 23</b> pull requests merged by me, and a codebase that stayed coherent under three-way parallel work. I also wrote about <b class="m">66%</b> of what shipped.</dd></div>
+      <div class="row"><dt>Context</dt><dd>A volunteering-programme app built by six people in two weeks. The whole team did the product work first — research, and deciding what was worth building — before splitting into a design group and a tech group to make it.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>Once a team splits, it drifts. Decisions taken in one group stop reaching the other, three developers on parallel branches diverge quietly, and both kinds of gap only surface late, when they are expensive.</dd></div>
+      <div class="row"><dt>Role</dt><dd>I sat across both. I took part in the product research and the decisions that came out of it, built in the tech group, and carried the project-management side — keeping design and engineering pointed at the same thing, folding design feedback back into what was already built, and owning the merges so parallel work actually converged.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd><b class="m">21 of 23</b> pull requests merged by me, the conflicts between them resolved as they arose, and a codebase that stayed coherent under three-way parallel work. I wrote about <b class="m">66%</b> of what shipped.</dd></div>
     </dl>
   </article>
 
@@ -354,7 +354,7 @@
     <li><b>Mentoring over hiring.</b> At GudangAda I grew three QA engineers into automation ownership rather than treating the framework as mine to guard.</li>
     <li><b>Ceremonies as tools, not status meetings.</b> I led sprint planning and retrospectives at Aladin Bank specifically to change process, and judged them by whether anything changed.</li>
     <li><b>Quality goals tied to business goals.</b> Working with product, design and backend to align what we tested with what the business actually needed to be true.</li>
-    <li><b>Coordination as real work.</b> On a three-person build I merged 21 of 23 pull requests and resolved the conflicts between them — the unglamorous work of making parallel efforts converge.</li>
+    <li><b>Coordination as real work.</b> On a six-person build I took the project-management role alongside building, merging 21 of 23 pull requests and resolving the conflicts between them — the unglamorous work of making parallel efforts converge.</li>
   </ul>
 
   <h2 class="sec">Background</h2>
