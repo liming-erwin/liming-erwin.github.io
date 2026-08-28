@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Liming Erwin Saputra — product-shaped case studies from six years of quality engineering.">
+<meta name="description" content="Liming Erwin Saputra - product-shaped case studies from six years of quality engineering.">
 <title>Quality as a Product Decision</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -205,14 +205,14 @@
 
   <h2 class="sec">Six decisions</h2>
 
-  <article class="case">
-    <h3>Getting into the conversation before the build, not after it</h3>
+    <article class="case">
+    <h3>Being the customer's eyes and ears</h3>
     <p class="ctx">Across every role · 2019–present</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>QA that arrives at the end can only report what is already wrong. By then the expensive decisions — scope, edge cases, what "done" means — have been made without the person who will have to verify them.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Be in the discussion with the PM and the developers while the work is still being shaped, and earn that seat by arguing from the business need rather than from test coverage. What is this actually for? Which failures would matter to a customer, and which are noise we can accept?</dd></div>
-      <div class="row"><dt>Practice</dt><dd>That conversation changes two things at once: what gets built, because ambiguity surfaces before code does, and what gets tested, because the risk worth covering is now explicit. Automation then carries the repeatable part so the team ships faster rather than more carefully.</dd></div>
-      <div class="row"><dt>Effect</dt><dd>Fewer defects reaching release, and less of the late-stage rework that comes from discovering a requirement was ambiguous only once it is built. This one I can describe but not measure — it never had a dashboard.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>QA that arrives at the end can only report what is already wrong, and a test plan written from the specification only tells you whether the thing works. Neither answers whether it is worth shipping, or whether anyone will use it the way the document assumes.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Be in the discussion while the work is still being shaped, and be the customer's representative once there. Ask the questions nobody else has a mandate to ask: does this actually matter to someone? Does it have to work this way? How will a customer really use it?</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Those answers change two things at once. What gets built, because ambiguity surfaces before code does. And what gets tested, because cases are written against the paths people genuinely take rather than the ones the spec describes — which also changes what counts as a serious defect.</dd></div>
+      <div class="row"><dt>Effect</dt><dd>Fewer defects reaching release, less late rework from requirements that turned out ambiguous, and a quality bar set by real use rather than by document coverage. This one I can describe but not measure — it never had a dashboard.</dd></div>
     </dl>
   </article>
 
@@ -228,13 +228,13 @@
   </article>
 
   <article class="case">
-    <h3>Being the customer's eyes and ears, before the release</h3>
+    <h3>Choosing which half to automate</h3>
     <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>A test plan written only from the specification tells you whether the thing works. It cannot tell you whether it is worth shipping, or whether anyone will use it the way the document assumes.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Treat QA as the customer's representative in the room. For every incoming product change, ask the questions nobody else had a mandate to ask: does this actually matter to someone? Does it have to work this way? How will a customer really use it?</dd></div>
-      <div class="row"><dt>Practice</dt><dd>Those answers set the test strategy. Cases get written against the paths people genuinely take rather than the ones the spec describes, which changes what counts as a serious defect. In banking that line is sharp — a rough edge in a money flow is not a cosmetic bug.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Releases judged by whether they held up in real use, with <b class="m">50% automation coverage</b> across Android and iOS carrying the repeatable part. Sprint planning and retrospectives run as the place process actually changed, not where status got reported.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>A digital bank's mobile app on Android and iOS, with far more that could be automated than there was time to automate. Chasing total coverage would have meant spreading thin across everything and gating nothing well.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Spend automation where it compounds — the repeatable regression that runs before every release — and keep human attention for the exploratory work where judgement beats repetition. Coverage was the consequence of that split, not the goal driving it.</dd></div>
+      <div class="row"><dt>Tradeoff</dt><dd>It means living with paths that are never machine-checked, which is only defensible if you have been deliberate about which ones. In a product moving customer money, that choice is the job.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd><b class="m">50% automation coverage</b> across both platforms, plus backend and CI work with the API automation team so failures surfaced before they reached the mobile layer.</dd></div>
     </dl>
   </article>
 
