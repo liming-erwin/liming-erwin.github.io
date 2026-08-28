@@ -8,12 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<style>
-  *,*::before,*::after{box-sizing:border-box}
-  body{margin:0}
-  img,svg{max-width:100%}
-  h1,h2,h3,p,dl,dd,figure{margin:0}
-</style>
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img,svg{max-width:100%}h1,h2,h3,p,dl,dd,figure{margin:0}</style>
 <style>
   :root {
     --paper:      #EFF2F1;
@@ -208,7 +203,7 @@
     <p class="note"><b>Straight up:</b> I have not held a PM title. Every role below is QA or SDET. What I am claiming is that the work involved prioritisation under constraint, cross-functional decisions, and building things for internal users — and that this is the part of the job I want more of.</p>
   </header>
 
-  <h2 class="sec">Five decisions</h2>
+  <h2 class="sec">Six decisions</h2>
 
   <article class="case">
     <h3>Getting into the conversation before the build, not after it</h3>
@@ -221,7 +216,29 @@
     </dl>
   </article>
 
+<article class="case">
+    <h3>Building for the team that isn't you</h3>
+    <p class="ctx">Ajaib · Senior SDET · 2025–present</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>Manual QA carried repetitive work that automation could absorb, but the automation was owned by a different part of the function and not shaped around their day.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Treat manual QA as users. Build staging automation and internal tooling aimed at their actual bottlenecks, rather than at coverage numbers that would look good in a report.</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Testing process at the stock-trading business unit is decided with product and engineering together, not handed down by QA after the fact.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Regression time reduced for the manual team, and automation initiatives run across the QA function rather than in one corner of it.</dd></div>
+    </dl>
+  </article>
+
   <article class="case">
+    <h3>Being the customer's eyes and ears, before the release</h3>
+    <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>A test plan written only from the specification tells you whether the thing works. It cannot tell you whether it is worth shipping, or whether anyone will use it the way the document assumes.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Treat QA as the customer's representative in the room. For every incoming product change, ask the questions nobody else had a mandate to ask: does this actually matter to someone? Does it have to work this way? How will a customer really use it?</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Those answers set the test strategy. Cases get written against the paths people genuinely take rather than the ones the spec describes, which changes what counts as a serious defect. In banking that line is sharp — a rough edge in a money flow is not a cosmetic bug.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Releases judged by whether they held up in real use, with <b class="m">50% automation coverage</b> across Android and iOS carrying the repeatable part. Sprint planning and retrospectives run as the place process actually changed, not where status got reported.</dd></div>
+    </dl>
+  </article>
+
+<article class="case">
     <h3>Starting a practice that didn't exist, without stopping the one that did</h3>
     <p class="ctx">GudangAda · Quality Engineer · 2021–2023</p>
     <dl class="rowset">
@@ -232,7 +249,7 @@
     </dl>
   </article>
 
-  <article class="case">
+<article class="case">
     <h3>A test suite nobody trusts is worth nothing</h3>
     <p class="ctx">Traveloka · SDET · 2019–2021</p>
     <dl class="rowset">
@@ -243,7 +260,7 @@
     </dl>
   </article>
 
-  <article class="case">
+<article class="case">
     <h3>Two developers, one machine</h3>
     <p class="ctx">Oren · Apple Developer Academy · 2026</p>
     <dl class="rowset">
@@ -305,17 +322,6 @@
       </div>
       <figcaption>Nothing to the right of the swap point knows or cares which source is attached. That is the entire point: the constraint was about people, and the fix was structural.</figcaption>
     </figure>
-  </article>
-
-  <article class="case">
-    <h3>Building for the team that isn't you</h3>
-    <p class="ctx">Ajaib · Senior SDET · 2025–present</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>Manual QA carried repetitive work that automation could absorb, but the automation was owned by a different part of the function and not shaped around their day.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Treat manual QA as users. Build staging automation and internal tooling aimed at their actual bottlenecks, rather than at coverage numbers that would look good in a report.</dd></div>
-      <div class="row"><dt>Practice</dt><dd>Testing process at the stock-trading business unit is decided with product and engineering together, not handed down by QA after the fact.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Regression time reduced for the manual team, and automation initiatives run across the QA function rather than in one corner of it.</dd></div>
-    </dl>
   </article>
 
   <h2 class="sec">How I work with people</h2>
