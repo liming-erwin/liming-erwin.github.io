@@ -3,17 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Liming Erwin Saputra — Senior SDET. Six years of test automation across mobile, web and backend.">
+<meta name="description" content="Liming Erwin Saputra - Senior SDET. Six years of test automation across mobile, web and backend.">
 <title>Liming Erwin Saputra</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<style>
-  *,*::before,*::after{box-sizing:border-box}
-  body{margin:0}
-  img,svg{max-width:100%}
-  h1,h2,h3,p,dl,dd,figure{margin:0}
-</style>
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img,svg{max-width:100%}h1,h2,h3,p,dl,dd,figure{margin:0}</style>
 <style>
   :root {
     --paper:      #EFF2F1;
@@ -311,6 +306,24 @@
     .exp .when { padding-top: 0; }
   }
 
+  .crosslink {
+    display: block; margin-top: 4px; padding: 12px 14px;
+    border: 1px solid var(--accent-dim); border-radius: 4px;
+    background: var(--surface); text-decoration: none;
+  }
+  .crosslink:hover { border-color: var(--accent); }
+  .crosslink .cl-k {
+    font-family: var(--f-mono); font-size: 9.5px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); display: block; margin-bottom: 4px;
+  }
+  .crosslink .cl-v { font-size: 13.5px; font-weight: 600; color: var(--accent); line-height: 1.35; }
+  .tail {
+    margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--rule);
+    display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: baseline;
+  }
+  .tail p { margin: 0; font-size: 14.5px; color: var(--ink-2); max-width: var(--measure); }
+  @media print { .crosslink, .tail { display: none; } }
+
   /* ---------- diagram ---------- */
 
   .diagram { margin-top: 36px; }
@@ -423,8 +436,8 @@
       <a href="mailto:limingerwin@gmail.com"><span>Email</span><span>limingerwin@gmail.com</span></a>
       <a href="https://www.linkedin.com/in/liming-erwin-saputra/"><span>LinkedIn</span><span>liming-erwin-saputra</span></a>
     </nav>
-    <p class="rail-note" style="padding-bottom:10px"><a href="product.html" style="font-family:var(--f-mono);font-size:12px;letter-spacing:0.04em">Product-focused version →</a></p>
-    <p class="rail-note" style="border-top:none;padding-top:0">ISTQB® CTFL 4.0 · Currently Senior SDET at Ajaib, Jakarta.</p>
+    <p class="rail-note">ISTQB® CTFL 4.0 · Currently Senior SDET at Ajaib, Jakarta.</p>
+    <a class="crosslink" href="product.html"><span class="cl-k">Also available</span><span class="cl-v">A product-focused read of the same work &rarr;</span></a>
   </aside>
 
   <main>
@@ -561,7 +574,6 @@
     <section class="project" id="oren">
       <div class="p-head">
         <h3 class="p-title">Oren</h3>
-        <span class="tag">In progress</span>
         <span class="tag muted">Team of 2</span>
       </div>
       <p class="p-what">A quality-control system for a fruit-sorting rig. An iPad takes per-fruit weight and colour readings from an ESP32 over Bluetooth, grades each fruit on-device, tracks it against a batch, and writes the grade back so the sorter routes the fruit into the right lane.</p>
@@ -592,7 +604,7 @@
             </div>
             <div>
               <dt>Period</dt>
-              <dd class="mono">Aug 2026 &mdash; ongoing</dd>
+              <dd class="mono">August 2026</dd>
             </div>
             <div>
               <dt>Target</dt>
@@ -841,6 +853,8 @@
       <p>Coverage, flake-rate and regression figures come from the QA reporting of the teams I worked in, at the time I worked there.</p>
       <p>Project share-of-code is <code>git blame -w -M</code> across the source files on each shipping branch, aggregated by author &mdash; lines that survived into the final build, with <code>-M</code> keeping moved code credited to whoever wrote it. Commit and pull-request counts come from the full history of each team repository, including the ones I do not own.</p>
     </section>
+
+    <div class="tail"><p>The same six years, told for a product audience — the decisions, the tradeoffs, and what happened. <a href="product.html">Read the product version &rarr;</a></p></div>
 
   </main>
 </div>
