@@ -227,14 +227,14 @@
     </dl>
   </article>
 
-<article class="case">
-    <h3>Choosing which half to automate</h3>
+  <article class="case">
+    <h3>Holding a line that keeps moving</h3>
     <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>A digital bank's mobile app on Android and iOS, with far more that could be automated than there was time to automate. Chasing total coverage would have meant spreading thin across everything and gating nothing well.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Spend automation where it compounds — the repeatable regression that runs before every release — and keep human attention for the exploratory work where judgement beats repetition. Coverage was the consequence of that split, not the goal driving it.</dd></div>
-      <div class="row"><dt>Tradeoff</dt><dd>It means living with paths that are never machine-checked, which is only defensible if you have been deliberate about which ones. In a product moving customer money, that choice is the job.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd><b class="m">50% automation coverage</b> across both platforms, plus backend and CI work with the API automation team so failures surfaced before they reached the mobile layer.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>Automation coverage is a ratio, and the denominator would not sit still. Every case manual QA added to the suite raised the bar. Automating nothing new did not hold the number steady — it made it fall.</dd></div>
+      <div class="row"><dt>Reality</dt><dd><b class="m">50%</b> was the floor we committed to keeping, not a summit we had reached. Holding it meant automation had to grow at least as fast as the manual suite it was measured against.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>That turns automation from a project with an end date into a standing obligation, and it makes the real question a prioritisation one: of the cases arriving this sprint, which earn a place in the automated suite and which stay manual?</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>The line held at <b class="m">50%</b> across Android and iOS while the suite underneath it kept growing, alongside backend and CI work with the API automation team so failures surfaced before they reached the mobile layer.</dd></div>
     </dl>
   </article>
 
@@ -338,14 +338,14 @@
     </dl>
   </article>
 
-  <article class="case">
-    <h3>Putting the risky half in one pair of hands</h3>
+    <article class="case">
+    <h3>The risky half in one pair of hands</h3>
     <p class="ctx">REFRM · Apple Developer Academy · Team of 3, 1 week · 2026</p>
     <dl class="rowset">
       <div class="row"><dt>Problem</dt><dd>A padel coaching app that watches your stroke through the camera and counts reps, built by three people in a single week. The 3D body-pose tracking was the part that might simply not work in time.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Split the team along that risk. One person took the computer vision end to end; I took everything the athlete touches — the training home, the session setup, the state behind them. The seam between us was agreed up front so neither side waited on the other.</dd></div>
-      <div class="row"><dt>Tradeoff</dt><dd>Concentrating the unknown in one person makes it a single point of failure. The upside is that it fails in one place: if the vision work had slipped, the rest of the app still existed and could have been demonstrated against a stub.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Both halves met in the middle in a week. I wrote <b class="m">100%</b> of the training and session-configuration screens, and integrated them against a pose-detection layer I did not build.</dd></div>
+      <div class="row"><dt>Split</dt><dd>The work divided along that risk. One person took the computer vision end to end; I took everything the athlete touches — the training home, the session setup, and the state behind them — and we agreed where the two would meet.</dd></div>
+      <div class="row"><dt>Effect</dt><dd>Concentrating the unknown in one place meant the rest of the app was never waiting on it. Had the vision work slipped, there would still have been something to show.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Both halves met in the middle inside the week. I wrote <b class="m">100%</b> of the training and session-configuration screens, and integrated them against a pose-detection layer I did not build.</dd></div>
     </dl>
   </article>
 
