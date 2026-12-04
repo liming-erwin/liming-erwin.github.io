@@ -203,65 +203,20 @@
     <p class="note"><b>Straight up:</b> I have not held a PM title. Every role below is QA or SDET. What I am claiming is that the work involved prioritisation under constraint, cross-functional decisions, and building things for internal users — and that this is the part of the job I want more of.</p>
   </header>
 
-  <h2 class="sec">Five decisions</h2>
-
-    <article class="case">
-    <h3>Being the customer's eyes and ears</h3>
-    <p class="ctx">Across every role · 2019–present</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>QA that arrives at the end can only report what is already wrong, and a test plan written from the specification only tells you whether the thing works. Neither answers whether it is worth shipping, or whether anyone will use it the way the document assumes.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Be in the discussion while the work is still being shaped, and be the customer's representative once there. Ask the questions nobody else has a mandate to ask: does this actually matter to someone? Does it have to work this way? How will a customer really use it?</dd></div>
-      <div class="row"><dt>Practice</dt><dd>Those answers change two things at once. What gets built, because ambiguity surfaces before code does. And what gets tested, because cases are written against the paths people genuinely take rather than the ones the spec describes — which also changes what counts as a serious defect.</dd></div>
-      <div class="row"><dt>Effect</dt><dd>Fewer defects reaching release, less late rework from requirements that turned out ambiguous, and a quality bar set by real use rather than by document coverage. This one I can describe but not measure — it never had a dashboard.</dd></div>
-    </dl>
-  </article>
-
-<article class="case">
-    <h3>Building for the team that isn't you</h3>
-    <p class="ctx">Ajaib · Senior SDET · 2025–present</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>Manual QA carried repetitive work that automation could absorb, but the automation was owned by a different part of the function and not shaped around their day.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Treat manual QA as users. Build staging automation and internal tooling aimed at their actual bottlenecks, rather than at coverage numbers that would look good in a report.</dd></div>
-      <div class="row"><dt>Practice</dt><dd>Testing process at the stock-trading business unit is decided with product and engineering together, not handed down by QA after the fact.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Regression time reduced for the manual team, and automation initiatives run across the QA function rather than in one corner of it.</dd></div>
-    </dl>
-  </article>
-
-  <article class="case">
-    <h3>Holding a line that keeps moving</h3>
-    <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>Automation coverage is a ratio, and the denominator would not sit still. Every case manual QA added to the suite raised the bar. Automating nothing new did not hold the number steady — it made it fall.</dd></div>
-      <div class="row"><dt>Reality</dt><dd><b class="m">50%</b> was the floor we committed to keeping, not a summit we had reached. Holding it meant automation had to grow at least as fast as the manual suite it was measured against.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>That turns automation from a project with an end date into a standing obligation, and it makes the real question a prioritisation one: of the cases arriving this sprint, which earn a place in the automated suite and which stay manual?</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>The line held at <b class="m">50%</b> across Android and iOS while the suite underneath it kept growing, alongside backend and CI work with the API automation team so failures surfaced before they reached the mobile layer.</dd></div>
-    </dl>
-  </article>
-
-<article class="case">
-    <h3>Starting a practice that didn't exist, without stopping the one that did</h3>
-    <p class="ctx">GudangAda · Quality Engineer · 2021–2023</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>Android automation coverage was zero. Every regression was manual, and the release cadence was outgrowing the team.</dd></div>
-      <div class="row"><dt>Constraint</dt><dd>Manual testing could not pause while automation was built. The backlog did not care that we were improving.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Build the framework incrementally against the highest-frequency regression paths first, rather than pursuing broad coverage. Keep the manual line running at <b class="m">50+ cases per sprint</b> throughout, and grow the team's capability alongside the tooling instead of hiring for it.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Coverage <b class="m">0% → 30%</b>. A separate Selenium proof of concept cut manual web regression <b class="m">30%</b>. Three QA engineers mentored into owning parts of it.</dd></div>
-    </dl>
-  </article>
-
-<article class="case">
-    <h3>A test suite nobody trusts is worth nothing</h3>
-    <p class="ctx">Traveloka · SDET · 2019–2021</p>
-    <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>Automation existed and was being ignored. Flaky failures meant engineers read red builds as noise, so the suite gated nothing.</dd></div>
-      <div class="row"><dt>Insight</dt><dd>The metric that mattered was not coverage, it was trust. A suite at high coverage that people route around has negative value — it costs maintenance and buys no confidence.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Prioritise stability over new coverage for a full cycle, then extend into API automation so defects surfaced before they reached the mobile layer at all.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>Flaky cases down <b class="m">30%</b>, <b class="m">100%</b> sanity coverage across iOS and Android, and a suite teams would actually block a release on.</dd></div>
-    </dl>
-  </article>
-
   <h2 class="sec">Apple Developer Academy</h2>
   <p style="font-size:15px;color:var(--ink-2);max-width:var(--measure);margin-bottom:6px">Four team projects built alongside the day job. Small teams, hard deadlines, and every decision visible in the git history.</p>
+
+<article class="case">
+    <h3>Decide what you will measure before you ship</h3>
+    <p class="ctx">Pay-ed! · Apple Developer Academy · Team of 2 developers, 6 weeks · 2026</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>A bill-splitting app is used by friends, around money, in the middle of dinner. After launch we would be guessing: where do people stop, do friends actually join, does a reminder lead to a payment, how often does the receipt scan fail. And the app holds exactly the data that must not be collected carelessly.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Write the questions first. Seven product questions, mapped to a matrix of 49 events, three funnels and the numbers for one dashboard, then build the tracking and a back office to read it. The rules came first too: nothing is sent before consent, amounts go as buckets, failures as codes, never names, titles or accessibility settings, and a data wipe unlinks the install.</dd></div>
+      <div class="row"><dt>Tradeoff</dt><dd>Less data than a team would like. We cannot answer a question the plan never asked, and bucketed amounts rule out exact revenue maths. Worth it: a smaller, defensible set that a privacy policy can describe in a few lines.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>All <b class="m">49</b> events wired, a back office with funnel views, search by person and support tools, and a metric on the dashboard that can be traced to the events behind it. I owned the tracking, the matrix and the back office; my commits are <b class="m">115 of 193</b>, and <b class="m">40%</b> of the Swift code.</dd></div>
+    </dl>
+  </article>
+
 
 <article class="case">
     <h3>Nobody should be blocked on a physical object</h3>
@@ -349,14 +304,60 @@
     </dl>
   </article>
 
-  <article class="case">
-    <h3>Decide what you will measure before you ship</h3>
-    <p class="ctx">Pay-ed! · Apple Developer Academy · Team of 2 developers, 6 weeks · 2026</p>
+  <h2 class="sec">Five decisions</h2>
+
+    <article class="case">
+    <h3>Being the customer's eyes and ears</h3>
+    <p class="ctx">Across every role · 2019–present</p>
     <dl class="rowset">
-      <div class="row"><dt>Problem</dt><dd>A bill-splitting app is used by friends, around money, in the middle of dinner. After launch we would be guessing: where do people stop, do friends actually join, does a reminder lead to a payment, how often does the receipt scan fail. And the app holds exactly the data that must not be collected carelessly.</dd></div>
-      <div class="row"><dt>Decision</dt><dd>Write the questions first. Seven product questions, mapped to a matrix of 49 events, three funnels and the numbers for one dashboard, then build the tracking and a back office to read it. The rules came first too: nothing is sent before consent, amounts go as buckets, failures as codes, never names, titles or accessibility settings, and a data wipe unlinks the install.</dd></div>
-      <div class="row"><dt>Tradeoff</dt><dd>Less data than a team would like. We cannot answer a question the plan never asked, and bucketed amounts rule out exact revenue maths. Worth it: a smaller, defensible set that a privacy policy can describe in a few lines.</dd></div>
-      <div class="row"><dt>Outcome</dt><dd>All <b class="m">49</b> events wired, a back office with funnel views, search by person and support tools, and a metric on the dashboard that can be traced to the events behind it. I owned the tracking, the matrix and the back office; my commits are <b class="m">115 of 193</b>, and <b class="m">40%</b> of the Swift code.</dd></div>
+      <div class="row"><dt>Problem</dt><dd>QA that arrives at the end can only report what is already wrong, and a test plan written from the specification only tells you whether the thing works. Neither answers whether it is worth shipping, or whether anyone will use it the way the document assumes.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Be in the discussion while the work is still being shaped, and be the customer's representative once there. Ask the questions nobody else has a mandate to ask: does this actually matter to someone? Does it have to work this way? How will a customer really use it?</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Those answers change two things at once. What gets built, because ambiguity surfaces before code does. And what gets tested, because cases are written against the paths people genuinely take rather than the ones the spec describes — which also changes what counts as a serious defect.</dd></div>
+      <div class="row"><dt>Effect</dt><dd>Fewer defects reaching release, less late rework from requirements that turned out ambiguous, and a quality bar set by real use rather than by document coverage. This one I can describe but not measure — it never had a dashboard.</dd></div>
+    </dl>
+  </article>
+
+<article class="case">
+    <h3>Building for the team that isn't you</h3>
+    <p class="ctx">Ajaib · Senior SDET · 2025–present</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>Manual QA carried repetitive work that automation could absorb, but the automation was owned by a different part of the function and not shaped around their day.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Treat manual QA as users. Build staging automation and internal tooling aimed at their actual bottlenecks, rather than at coverage numbers that would look good in a report.</dd></div>
+      <div class="row"><dt>Practice</dt><dd>Testing process at the stock-trading business unit is decided with product and engineering together, not handed down by QA after the fact.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Regression time reduced for the manual team, and automation initiatives run across the QA function rather than in one corner of it.</dd></div>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>Holding a line that keeps moving</h3>
+    <p class="ctx">Aladin Bank · SDET · 2023–2025</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>Automation coverage is a ratio, and the denominator would not sit still. Every case manual QA added to the suite raised the bar. Automating nothing new did not hold the number steady — it made it fall.</dd></div>
+      <div class="row"><dt>Reality</dt><dd><b class="m">50%</b> was the floor we committed to keeping, not a summit we had reached. Holding it meant automation had to grow at least as fast as the manual suite it was measured against.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>That turns automation from a project with an end date into a standing obligation, and it makes the real question a prioritisation one: of the cases arriving this sprint, which earn a place in the automated suite and which stay manual?</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>The line held at <b class="m">50%</b> across Android and iOS while the suite underneath it kept growing, alongside backend and CI work with the API automation team so failures surfaced before they reached the mobile layer.</dd></div>
+    </dl>
+  </article>
+
+<article class="case">
+    <h3>Starting a practice that didn't exist, without stopping the one that did</h3>
+    <p class="ctx">GudangAda · Quality Engineer · 2021–2023</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>Android automation coverage was zero. Every regression was manual, and the release cadence was outgrowing the team.</dd></div>
+      <div class="row"><dt>Constraint</dt><dd>Manual testing could not pause while automation was built. The backlog did not care that we were improving.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Build the framework incrementally against the highest-frequency regression paths first, rather than pursuing broad coverage. Keep the manual line running at <b class="m">50+ cases per sprint</b> throughout, and grow the team's capability alongside the tooling instead of hiring for it.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Coverage <b class="m">0% → 30%</b>. A separate Selenium proof of concept cut manual web regression <b class="m">30%</b>. Three QA engineers mentored into owning parts of it.</dd></div>
+    </dl>
+  </article>
+
+<article class="case">
+    <h3>A test suite nobody trusts is worth nothing</h3>
+    <p class="ctx">Traveloka · SDET · 2019–2021</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>Automation existed and was being ignored. Flaky failures meant engineers read red builds as noise, so the suite gated nothing.</dd></div>
+      <div class="row"><dt>Insight</dt><dd>The metric that mattered was not coverage, it was trust. A suite at high coverage that people route around has negative value — it costs maintenance and buys no confidence.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Prioritise stability over new coverage for a full cycle, then extend into API automation so defects surfaced before they reached the mobile layer at all.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>Flaky cases down <b class="m">30%</b>, <b class="m">100%</b> sanity coverage across iOS and Android, and a suite teams would actually block a release on.</dd></div>
     </dl>
   </article>
 
