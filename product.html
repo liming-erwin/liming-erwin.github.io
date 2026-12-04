@@ -329,8 +329,9 @@
   .case > .ctx { grid-column:1; grid-row:2; margin:0 !important; }
   .case > .rowset { grid-column:2; grid-row:1 / span 3; }
   .case > figure.fig { grid-column:2; grid-row:4; }
-  .bg-wrap, .close, ul.plain { max-width:900px; }
-  .standfirst, .note { max-width:820px; }
+  .bg-wrap, .close, ul.plain { max-width:none; }
+  .standfirst, .note { max-width:1000px; }
+  ul.plain li, .close p, .row dd, figure.fig figcaption { max-width:none !important; }
   @media (max-width:780px) {
     .case { display:block; }
     .exp { grid-template-columns:minmax(0,1fr) !important; }
