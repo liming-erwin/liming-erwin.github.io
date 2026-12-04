@@ -558,7 +558,8 @@
   table.ledger { min-width:0 !important; table-layout:auto; }
   table.ledger td, table.ledger th { padding-right:10px !important; }
   table.ledger td.num { white-space:nowrap !important; }
-  table.ledger td.num .pct { display:block; }
+  table.ledger td.num .pct { display:inline; }
+  table.ledger td.num .pct::after { content:" \00b7"; font-weight:400; }
   .p-grid { display:grid !important; grid-template-columns:240px minmax(0,1fr); gap:48px !important; align-items:start; }
   .p-grid .spec { order:-1; }
   .shot-strip { gap:20px !important; }
