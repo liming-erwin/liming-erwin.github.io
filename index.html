@@ -444,7 +444,7 @@
 
     <section class="thesis">
       <p class="lead">Six years making quality <em>measurable</em>.</p>
-      <p class="sub">I build test automation for teams that ship to millions — API, mobile and web — and I have taken coverage from zero more than once. I also went through the Apple Developer Academy and shipped three apps with it, because knowing how the thing is built changes how you test it. Every figure on this page is one I can source.</p>
+      <p class="sub">I build test automation for teams that ship to millions — API, mobile and web — and I have taken coverage from zero more than once. I also went through the Apple Developer Academy and shipped four apps with it, because knowing how the thing is built changes how you test it. Every figure on this page is one I can source.</p>
     </section>
     <section class="block" id="experience">
       <h2 class="block-h">Experience</h2>
@@ -518,7 +518,7 @@
         <div class="cred">
           <div class="cred-k">Programme</div>
           <div class="cred-v">Apple Developer Academy</div>
-          <div class="cred-d">Source of the three projects below</div>
+          <div class="cred-d">Source of the four projects below</div>
         </div>
         <div class="cred">
           <div class="cred-k">Degree</div>
@@ -534,7 +534,7 @@
     </section>
     <section class="block" id="projects">
       <h2 class="block-h">Engineering projects</h2>
-      <p class="sub" style="margin-bottom:26px">Three apps built with a team at the Apple Developer Academy. Included because the recurring question put to a QA engineer is whether they can build as well as test. Contribution measured, not estimated.</p>
+      <p class="sub" style="margin-bottom:26px">Four apps built with a team at the Apple Developer Academy. Included because the recurring question put to a QA engineer is whether they can build as well as test. Contribution measured, not estimated.</p>
       <div class="ledger-wrap">
         <table class="ledger">
           <caption>Measured contribution, per project</caption>
@@ -547,6 +547,12 @@
             </tr>
           </thead>
           <tbody>
+            <tr>
+              <td class="name"><a href="#payed">Pay-ed!</a></td>
+              <td>Bill and trip splitting, with its back office</td>
+              <td class="num">115&thinsp;/&thinsp;193</td>
+              <td class="num"><span class="pct">40%</span> &nbsp;21,545&thinsp;/&thinsp;54,209</td>
+            </tr>
             <tr>
               <td class="name"><a href="#oren">Oren</a></td>
               <td>Fruit-grading QC, iPad&nbsp;+&nbsp;ESP32</td>
@@ -567,6 +573,70 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- ============ PAY-ED! ============ -->
+    <section class="project" id="payed">
+      <div class="p-head">
+        <h3 class="p-title">Pay-ed!</h3>
+        <span class="tag muted">Team of 2 developers</span>
+        <span class="tag muted">6 weeks</span>
+      </div>
+      <p class="p-what">An iPhone app for splitting restaurant bills and group trips &mdash; scan a receipt, claim your items, pay your share, and see who still owes. It ships with a back office so the team can see how it is used, support the people using it, and measure whether it works.</p>
+
+      <div class="p-grid">
+        <div class="p-body">
+          <p>The one project here built to be run as a product rather than handed in as a demo. Once real people use it, the question is what they actually do with it, so I took the half that is not on the screen: what the app records, how that is measured, and the tools the team uses to read it and to support users.</p>
+
+          <h3 class="mark">What I owned</h3>
+          <ul class="work">
+            <li><b>Tracking</b> &mdash; the in-app analytics layer: 49 events across onboarding, scanning, sharing, paying and trips, an insert-only table with a 13-month purge, and a persisted queue that flushes in batches. <span class="q">539&thinsp;/&thinsp;539 lines mine</span></li>
+            <li><b>The metrics matrix</b> &mdash; seven product questions mapped to events, three funnels, and the numbers for the main dashboard (activation, scan correction rate, join time, paid within 24&nbsp;h, retention). Written so a metric can be traced to the events it needs.</li>
+            <li><b>Privacy by design</b> &mdash; no names, titles, exact amounts or accessibility settings leave the phone; amounts go as buckets, failures as codes, consent comes first, and a data wipe unlinks the install.</li>
+            <li><b>Back office</b> &mdash; the admin side of the product: analytics and funnel views, search by person, account and support tools, and push broadcast, backed by 15 admin migrations and five admin Edge Functions.</li>
+            <li><b>Widgets and App Clip push</b> &mdash; the trip and bill widgets, and push for the App Clip. <span class="q">1,218&thinsp;/&thinsp;1,423 and 126&thinsp;/&thinsp;126 lines mine</span></li>
+            <li><b>Design system and model tests</b> &mdash; shared components, plus the unit tests around the core models. <span class="q">3,333&thinsp;/&thinsp;5,488 and 2,049&thinsp;/&thinsp;4,056 lines mine</span></li>
+          </ul>
+
+          <h3 class="mark">Built with a teammate</h3>
+          <ul class="work other">
+            <li>The networking layer and the view models behind the main flows. I built the design system, the widgets and the tracking around them, and shared the feature screens with him.</li>
+          </ul>
+        </div>
+
+        <div class="spec">
+          <dl>
+            <div>
+              <dt>Role</dt>
+              <dd>iOS, tracking &amp; back office</dd>
+            </div>
+            <div>
+              <dt>Period</dt>
+              <dd class="mono">21 Oct &mdash; 30 Nov 2026</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd class="stack">
+                <span>Swift</span><span>SwiftUI</span><span>WidgetKit</span><span>App Clips</span><span>Supabase</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Repository</dt>
+              <dd>Private team repository</dd>
+            </div>
+          </dl>
+          <div class="bars">
+            <div class="bar-row" style="--w:40%">
+              <div class="bar-top"><span>Code</span><b>40%</b></div>
+              <div class="track"><div class="fill"></div></div>
+            </div>
+            <div class="bar-row" style="--w:60%">
+              <div class="bar-top"><span>Commits</span><b>115 / 193</b></div>
+              <div class="track"><div class="fill"></div></div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -852,7 +922,7 @@
     <section class="method">
       <h2>About the numbers</h2>
       <p>Coverage, flake-rate and regression figures come from the QA reporting of the teams I worked in, at the time I worked there.</p>
-      <p>Project share-of-code is <code>git blame -w -M</code> across the source files on each shipping branch, aggregated by author &mdash; lines that survived into the final build, with <code>-M</code> keeping moved code credited to whoever wrote it. Commit and pull-request counts come from the full history of each team repository, including the ones I do not own.</p>
+      <p>Project share-of-code is <code>git blame -w -M</code> across the source files on each shipping branch, aggregated by author &mdash; lines that survived into the final build, with <code>-M</code> keeping moved code credited to whoever wrote it. Commit and pull-request counts come from the full history of each team repository, including the ones I do not own. For Pay-ed! the share covers the Swift sources only; the back office, its SQL and Edge Functions, and the metrics document are not in that figure, so it understates what I worked on there.</p>
     </section>
 
     <div class="tail"><p>The same six years, told for a product audience — the decisions, the tradeoffs, and what happened. <a href="product.html">Read the product version &rarr;</a></p></div>

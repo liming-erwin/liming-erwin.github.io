@@ -261,7 +261,7 @@
   </article>
 
   <h2 class="sec">Apple Developer Academy</h2>
-  <p style="font-size:15px;color:var(--ink-2);max-width:var(--measure);margin-bottom:6px">Three team projects built alongside the day job. Small teams, hard deadlines, and every decision visible in the git history.</p>
+  <p style="font-size:15px;color:var(--ink-2);max-width:var(--measure);margin-bottom:6px">Four team projects built alongside the day job. Small teams, hard deadlines, and every decision visible in the git history.</p>
 
 <article class="case">
     <h3>Nobody should be blocked on a physical object</h3>
@@ -346,6 +346,17 @@
       <div class="row"><dt>Split</dt><dd>The work divided along that risk. One person took the computer vision end to end; I took everything the athlete touches — the training home, the session setup, and the state behind them — and we agreed where the two would meet.</dd></div>
       <div class="row"><dt>Effect</dt><dd>Concentrating the unknown in one place meant the rest of the app was never waiting on it. Had the vision work slipped, there would still have been something to show.</dd></div>
       <div class="row"><dt>Outcome</dt><dd>Both halves met in the middle inside the week. I wrote <b class="m">100%</b> of the training and session-configuration screens, and integrated them against a pose-detection layer I did not build.</dd></div>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>Decide what you will measure before you ship</h3>
+    <p class="ctx">Pay-ed! · Apple Developer Academy · Team of 2 developers, 6 weeks · 2026</p>
+    <dl class="rowset">
+      <div class="row"><dt>Problem</dt><dd>A bill-splitting app is used by friends, around money, in the middle of dinner. After launch we would be guessing: where do people stop, do friends actually join, does a reminder lead to a payment, how often does the receipt scan fail. And the app holds exactly the data that must not be collected carelessly.</dd></div>
+      <div class="row"><dt>Decision</dt><dd>Write the questions first. Seven product questions, mapped to a matrix of 49 events, three funnels and the numbers for one dashboard, then build the tracking and a back office to read it. The rules came first too: nothing is sent before consent, amounts go as buckets, failures as codes, never names, titles or accessibility settings, and a data wipe unlinks the install.</dd></div>
+      <div class="row"><dt>Tradeoff</dt><dd>Less data than a team would like. We cannot answer a question the plan never asked, and bucketed amounts rule out exact revenue maths. Worth it: a smaller, defensible set that a privacy policy can describe in a few lines.</dd></div>
+      <div class="row"><dt>Outcome</dt><dd>All <b class="m">49</b> events wired, a back office with funnel views, search by person and support tools, and a metric on the dashboard that can be traced to the events behind it. I owned the tracking, the matrix and the back office; my commits are <b class="m">115 of 193</b>, and <b class="m">40%</b> of the Swift code.</dd></div>
     </dl>
   </article>
 
