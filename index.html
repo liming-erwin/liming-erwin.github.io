@@ -456,8 +456,8 @@
   .row dt { padding-top:0 !important; }
 
   /* page frame: single column, no sidebar */
-  .shell { display:block !important; max-width:680px !important; padding:0 24px 120px !important; }
-  .wrap { max-width:680px !important; padding:72px 24px 120px !important; }
+  .shell { display:block !important; max-width:1200px !important; padding:0 24px 120px !important; }
+  .wrap { max-width:1200px !important; padding:72px 24px 120px !important; }
   .rail { position:static !important; padding:72px 0 0 !important; gap:14px !important; }
   main { padding-top:0 !important; }
   .rail h1, h1 { font-family:var(--f-display) !important; font-weight:600 !important; letter-spacing:-.01em !important; font-size:30px !important; max-width:none !important; line-height:1.2 !important; }
@@ -497,14 +497,14 @@
   .spec { background:none !important; border:0 !important; padding:0 !important; position:static !important; gap:10px !important; }
   .spec dl { gap:4px !important; }
   .spec dl > div { display:flex; gap:14px; }
-  .spec dt { min-width:90px; font-weight:400 !important; }
+  .spec dt { min-width:72px; font-weight:400 !important; }
   .spec dd, .spec dd.mono { font-family:var(--f-body) !important; font-size:16px !important; }
   .stack span { display:inline !important; background:none !important; border:0 !important; padding:0 !important; font-family:var(--f-body) !important; font-size:16px !important; color:var(--ink) !important; }
   .stack span:not(:last-child)::after { content:", "; }
   .bars { border:0 !important; padding:0 !important; gap:2px !important; }
   .bar-row { flex-direction:row !important; }
   .bar-top { justify-content:flex-start !important; gap:14px !important; }
-  .bar-top > span { min-width:90px; }
+  .bar-top > span { min-width:72px; }
   .bar-top b { font-family:var(--f-body) !important; font-size:16px !important; }
   .track { display:none !important; }
 
@@ -559,8 +559,11 @@
   table.ledger td, table.ledger th { padding-right:10px !important; }
   table.ledger td.num { white-space:nowrap !important; }
   table.ledger td.num .pct { display:block; }
+  .p-grid { display:grid !important; grid-template-columns:240px minmax(0,1fr); gap:48px !important; align-items:start; }
+  .p-grid .spec { order:-1; }
+  .shot-strip { gap:20px !important; }
   @media (max-width:780px) {
-    .exp { grid-template-columns:minmax(0,1fr) !important; }
+    .exp, .p-grid { grid-template-columns:minmax(0,1fr) !important; }
     .rail { padding-top:48px !important; }
   }
 </style>
